@@ -1,5 +1,7 @@
 # lmcode Rust shop sample
 
+Documentation: [Quick reference](https://www.lmctl.com/tools/lmcode-rust-sample/) | [LLM skill](https://www.lmctl.com/tools/lmcode-rust-sample/skill.html) | [Guide](https://www.lmctl.com/tools/lmcode-rust-sample/guide.html) | [Reference](https://www.lmctl.com/tools/lmcode-rust-sample/reference.html)
+
 **Agent entry point:** start with [domain types and bindings](src/shop.rs),
 [CLI and result protocol](src/main.rs), and the [portable contract](sample-suite/CONTRACT.md).
 This is a native Rust host for compiled lmscript bytecode, not an interpreter.
@@ -11,7 +13,6 @@ library, with no crates.io dependencies or sibling checkout needed to build.
 Build lmscript from current mono main with opaque program and builder support.
 Set `LMSCRIPT_BIN` to that build's `lmscript/bin/lmscript`, then run `./test.sh`.
 The compiler is external to this host; no global installation is required.
-
 
 Use Rust stable, Python 3 (vendor locks), Bash, and Node 24 with current lmscript.
 CI runs the same test on Linux x64/arm64, macOS x64/arm64, and Windows x64.
@@ -112,7 +113,6 @@ Update reviewed pins with `scripts/sync-sdk.sh SOURCE COMMIT` and
 `scripts/sync-suite.sh SOURCE COMMIT`. Run the full gate with `./test.sh` after
 setting `LMSCRIPT_BIN`. Vendored files are copied from committed upstream bytes;
 do not reformat them or record expectations from this port.
-
 
 Windows produces `target/release/lmcode-rust-sample.exe`; the test script handles
 that suffix. The application is MIT licensed; the vendored SDK's MIT text is
