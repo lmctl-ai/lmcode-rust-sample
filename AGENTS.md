@@ -2,6 +2,13 @@
 
 Native Rust host sample for compiled lmscript bytecode (lmcode Rust SDK, vendored in `vendor/lmcode-rust`). Not an interpreter.
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/lmcode-rust-sample
+depends_on: lmctl-ai/lmcode-rust
+```
+
 ## Start here
 
 - Read `durable-memory/index.md` first (pins, protocol ownership, status).
